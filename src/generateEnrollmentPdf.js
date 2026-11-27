@@ -34,6 +34,10 @@ function generateEnrollmentPdf(data, outputPath, school) {
       doc.on('error', error => { stream.destroy(); reject(error); });
       doc.pipe(stream);
       const width = doc.page.width;
+      doc.image(path.join(__dirname, '../public/background.jpg'), 0, 0, {
+        width: doc.page.width,
+        height: doc.page.height,
+      });
       const text = (value,x,y,size=11,options={}) => doc.font('TC').fontSize(size).fillColor('#000000').text(value,x,y,{width:width-100,lineBreak:false,...options});
       doc.font('TC-Bold').fontSize(25).fillColor('#000000').text(school.schoolNameZh,50,52,{width:width-100,align:'center',characterSpacing:2});
       text(school.schoolNameEn,50,96,13.5,{align:'center'});
