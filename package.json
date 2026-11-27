@@ -1,0 +1,17 @@
+{
+  "name": "taiwan-enrollment-demo",
+  "version": "0.5.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "generate": "node generate.js",
+    "start": "node generate.js --random"
+  },
+  "dependencies": {
+    "pdfkit": "0.17.2",
+    "fontkit": "2.0.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

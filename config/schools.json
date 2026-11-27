@@ -1,0 +1,433 @@
+[
+  {
+    "schoolNameZh": "國立臺灣大學",
+    "schoolNameEn": "National Taiwan University",
+    "unit": "教務處註冊組",
+    "title": "在學證明書",
+    "issuePlace": "臺北市",
+    "footerDisclaimer": "本文件為教務系統開發測試樣本，非正式證明文件",
+    "code": "ntu",
+    "certificatePrefix": "臺大教註字",
+    "studentIdRule": "9碼：學制1碼 + 入學民國年末2碼 + 學院1碼 + 系所2碼 + 組別1碼 + 流水號2碼。台大依公開結構；其餘學校及配置代碼為開發用映射，非官方編碼。",
+    "departments": [
+      {
+        "nameZh": "中國文學系",
+        "nameEn": "Department of Chinese Literature",
+        "collegeCode": "1",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "數學系",
+        "nameEn": "Department of Mathematics",
+        "collegeCode": "2",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "物理學系",
+        "nameEn": "Department of Physics",
+        "collegeCode": "2",
+        "departmentCode": "02",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "化學系",
+        "nameEn": "Department of Chemistry",
+        "collegeCode": "2",
+        "departmentCode": "03",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "電機工程學系",
+        "nameEn": "Department of Electrical Engineering",
+        "collegeCode": "9",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "資訊工程學系",
+        "nameEn": "Department of Computer Science and Information Engineering",
+        "collegeCode": "9",
+        "departmentCode": "02",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      }
+    ],
+    "titleEn": "Student Status Certificate",
+    "shortNameEn": "NTU"
+  },
+  {
+    "schoolNameZh": "國立陽明交通大學",
+    "schoolNameEn": "National Yang Ming Chiao Tung University",
+    "unit": "教務處註冊組",
+    "title": "在學證明書",
+    "issuePlace": "新竹市",
+    "footerDisclaimer": "本文件為教務系統開發測試樣本，非正式證明文件",
+    "code": "nycu",
+    "certificatePrefix": "陽明交大教註字",
+    "studentIdRule": "9碼：學制1碼 + 入學民國年末2碼 + 學院1碼 + 系所2碼 + 組別1碼 + 流水號2碼。台大依公開結構；其餘學校及配置代碼為開發用映射，非官方編碼。",
+    "departments": [
+      {
+        "nameZh": "資訊工程學系",
+        "nameEn": "Department of Computer Science",
+        "collegeCode": "1",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "電機工程學系",
+        "nameEn": "Department of Electrical Engineering",
+        "collegeCode": "2",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "應用數學系",
+        "nameEn": "Department of Applied Mathematics",
+        "collegeCode": "3",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "應用化學系",
+        "nameEn": "Department of Applied Chemistry",
+        "collegeCode": "3",
+        "departmentCode": "02",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "機械工程學系",
+        "nameEn": "Department of Mechanical Engineering",
+        "collegeCode": "4",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "管理科學系",
+        "nameEn": "Department of Management Science",
+        "collegeCode": "5",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      }
+    ],
+    "titleEn": "Student Status Certificate",
+    "shortNameEn": "NYCU"
+  },
+  {
+    "schoolNameZh": "國立清華大學",
+    "schoolNameEn": "National Tsing Hua University",
+    "unit": "教務處註冊組",
+    "title": "在學證明書",
+    "issuePlace": "新竹市",
+    "footerDisclaimer": "本文件為教務系統開發測試樣本，非正式證明文件",
+    "code": "nthu",
+    "certificatePrefix": "清大教註字",
+    "studentIdRule": "9碼：學制1碼 + 入學民國年末2碼 + 學院1碼 + 系所2碼 + 組別1碼 + 流水號2碼。台大依公開結構；其餘學校及配置代碼為開發用映射，非官方編碼。",
+    "departments": [
+      {
+        "nameZh": "中國文學系",
+        "nameEn": "Department of Chinese Literature",
+        "collegeCode": "1",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "數學系",
+        "nameEn": "Department of Mathematics",
+        "collegeCode": "2",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "物理學系",
+        "nameEn": "Department of Physics",
+        "collegeCode": "2",
+        "departmentCode": "02",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "化學系",
+        "nameEn": "Department of Chemistry",
+        "collegeCode": "2",
+        "departmentCode": "03",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "電機工程學系",
+        "nameEn": "Department of Electrical Engineering",
+        "collegeCode": "3",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "資訊工程學系",
+        "nameEn": "Department of Computer Science",
+        "collegeCode": "3",
+        "departmentCode": "02",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      }
+    ],
+    "titleEn": "Student Status Certificate",
+    "shortNameEn": "NTHU"
+  },
+  {
+    "schoolNameZh": "國立成功大學",
+    "schoolNameEn": "National Cheng Kung University",
+    "unit": "教務處註冊組",
+    "title": "在學證明書",
+    "issuePlace": "臺南市",
+    "footerDisclaimer": "本文件為教務系統開發測試樣本，非正式證明文件",
+    "code": "ncku",
+    "certificatePrefix": "成大教註字",
+    "studentIdRule": "9碼：學制1碼 + 入學民國年末2碼 + 學院1碼 + 系所2碼 + 組別1碼 + 流水號2碼。台大依公開結構；其餘學校及配置代碼為開發用映射，非官方編碼。",
+    "departments": [
+      {
+        "nameZh": "中國文學系",
+        "nameEn": "Department of Chinese Literature",
+        "collegeCode": "1",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "數學系",
+        "nameEn": "Department of Mathematics",
+        "collegeCode": "2",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "物理學系",
+        "nameEn": "Department of Physics",
+        "collegeCode": "2",
+        "departmentCode": "02",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "化學系",
+        "nameEn": "Department of Chemistry",
+        "collegeCode": "2",
+        "departmentCode": "03",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "機械工程學系",
+        "nameEn": "Department of Mechanical Engineering",
+        "collegeCode": "3",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "土木工程學系",
+        "nameEn": "Department of Civil Engineering",
+        "collegeCode": "3",
+        "departmentCode": "02",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      }
+    ],
+    "titleEn": "Student Status Certificate",
+    "shortNameEn": "NCKU"
+  },
+  {
+    "schoolNameZh": "國立嘉義大學",
+    "schoolNameEn": "National Chiayi University",
+    "unit": "教務處註冊組",
+    "title": "在學證明書",
+    "issuePlace": "嘉義市",
+    "footerDisclaimer": "本文件為教務系統開發測試樣本，非正式證明文件",
+    "code": "ncyu",
+    "certificatePrefix": "嘉大教註字",
+    "studentIdRule": "9碼：學制1碼 + 入學民國年末2碼 + 學院1碼 + 系所2碼 + 組別1碼 + 流水號2碼。台大依公開結構；其餘學校及配置代碼為開發用映射，非官方編碼。",
+    "departments": [
+      {
+        "nameZh": "財務金融學系",
+        "nameEn": "Department of Banking and Finance",
+        "collegeCode": "3",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R"
+        ]
+      },
+      {
+        "nameZh": "企業管理學系",
+        "nameEn": "Department of Business Administration",
+        "collegeCode": "3",
+        "departmentCode": "02",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      },
+      {
+        "nameZh": "中國文學系",
+        "nameEn": "Department of Chinese Literature",
+        "collegeCode": "1",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R"
+        ]
+      },
+      {
+        "nameZh": "外國語言學系",
+        "nameEn": "Department of Foreign Languages",
+        "collegeCode": "1",
+        "departmentCode": "02",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R"
+        ]
+      },
+      {
+        "nameZh": "應用數學系",
+        "nameEn": "Department of Applied Mathematics",
+        "collegeCode": "2",
+        "departmentCode": "01",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R"
+        ]
+      },
+      {
+        "nameZh": "資訊工程學系",
+        "nameEn": "Department of Computer Science and Information Engineering",
+        "collegeCode": "2",
+        "departmentCode": "02",
+        "groupCode": "0",
+        "programs": [
+          "B",
+          "R",
+          "D"
+        ]
+      }
+    ],
+    "titleEn": "Student Status Certificate",
+    "shortNameEn": "NCYU"
+  }
+]
